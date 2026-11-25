@@ -121,3 +121,13 @@ its corresponding weight vector.
 
 The original experiment's input matrix and exact weight
 configuration still require verification.
+
+## Supplementary Research Materials
+
+- [Official 2025 HiMCM Problem B](docs/2025_HiMCM_Problem_B.pdf)
+- [Research Poster](docs/Research_Poster.pdf)
+
+The supplementary research poster extends the original
+HiMCM study through statistical hypothesis testing,
+indicator weight analysis, and visual comparisons
+of sustainability performance across candidate cities.
